@@ -1,11 +1,13 @@
-# Ascensor 3D · Digital Twin Showcase
+# Ascensor 3D · Digital Twin Showcase `[WIP]`
+
+> **Work in Progress (WIP):** This project is actively under development. The interactive 3D simulator, physical/electrical subassemblies, and documentation are evolving continuously.
 
 Interactive 3D digital twin of a physical three-floor elevator scale model, built from real measurements in Blender and brought to the browser with real-time mechanics, custom shaders, and progressive WebGL path tracing.
 
-- **Live experience:** [ascensor-3d.vercel.app](https://ascensor-3d.vercel.app/)
-- **Direct 3D simulator:** [ascensor-3d.vercel.app/simulador](https://ascensor-3d.vercel.app/simulador)
+- **Live experience (WIP):** [ascensor-3d.vercel.app](https://ascensor-3d.vercel.app/)
+- **Direct 3D simulator (WIP):** [ascensor-3d.vercel.app/simulador](https://ascensor-3d.vercel.app/simulador)
 
-> **Note:** This repository documents the engineering process and architecture only. Source code, CAD/Blender files, and 3D assets remain private.
+> **Access note:** This repository documents the engineering process and architecture only. Source code, CAD/Blender files, and 3D assets remain private.
 
 ---
 
@@ -13,6 +15,7 @@ Interactive 3D digital twin of a physical three-floor elevator scale model, buil
 
 | Parameter | Value |
 | --- | --- |
+| Status | **Work in Progress (WIP)** |
 | Structural tower | 2.0 m slotted black L-profile frame with leveling feet |
 | Modeled components | 1,052 objects (Blender 5.1 master assembly) |
 | Transmission | Lower gearmotor, 4 × 24-tooth sprockets, 387-link roller chain |
@@ -44,6 +47,14 @@ Authored the master assembly in Blender 5.1 with a custom Python add-on for simu
 - Real-time CAD exploded view (`Explode` slider)
 - Synthesized Web Audio mechanical feedback (pushbuttons, rotary detent, breaker clunk, E-stop latch/pop, motor hum, and arrival relay)
 - Studio / Workshop / Sunset / Night lighting presets and optional progressive GPU Ray/Path Tracing
+
+---
+
+## Currently In Progress
+
+- Electrical cabinet internals (contactors, internal lining, and bundled wiring layout)
+- Cable routing and physics for internal harnesses
+- Ongoing mechanical, visual, and UX refinements across desktop and mobile
 
 ---
 
